@@ -4,7 +4,7 @@
     "pub_date":  "2026-12-29T18:03:38Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "untrusted comment: signature from tauri secret key\nRUS5VOV4az4KNvmYLGhsADSD+e9caRK7nRZ6PVuPvcb9YMHhyu1xL/KdLAhASqmB0aCgKACqPNwTYzZbPxpYAdydaIh7KoE5lwo=\ntrusted comment: timestamp:1798567247\tfile:LeoFlow_0.1.8_x64-setup.exe\tversion:0.1.8\n1Tua30NfxPkjw9NANujcQZ/jMcPBQyYedpwNymspXiVA9xJq9OziLYwF3U2wOAMHfV4gyhkkGLgLIJ3i5tLTDg==\n",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNVZPVjRhejRLTnZtWUxHaHNBRFNEK2U5Y2FSSzduUlo2UFZ1UHZjYjlZTUhoeXUxeEwvS2RMQWhBU3FtQjBhQ2dLQUNxUE53VFl6WmJQeHBZQWR5ZGFJaDdLb0U1bHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3MjQ3CWZpbGU6TGVvRmxvd18wLjEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgKMVR1YTMwTmZ4UGtqdzlOQU51amNRWi9qTWNQQlF5WWVkcHdOeW1zcFhpVkE5eEpxOU96aUxZd0YzVTJ3T0FNSGZWNGd5aGtrR0xnTElKM2k1dExURGc9PQo=",
                                              "url":  "https://github.com/Vasylmykhayliv848/LeoFlow-Updates/releases/download/v0.1.8/LeoFlow_0.1.8_x64-setup.exe"
                                          }
                   }
