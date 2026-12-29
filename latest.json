@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.5",
-    "notes":  "Signed Windows x64 LeoFlow update with updater diagnostics.",
-    "pub_date":  "2026-12-29T12:24:11Z",
+    "version":  "0.1.7",
+    "notes":  "Signed Windows x64 LeoFlow release with the bundled API sidecar.",
+    "pub_date":  "2026-12-29T17:18:29Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNVZPVjRhejRLTmdCZGNCRkFIUk80TENDcGFkdE1NODBieE9ZZGhQNjd3Z0o4WFk5b1J4U2FFdEpCSFVscXc4cUNxbXQ2Snprb3JUOERNWWE1eTVBbEt5RnJpR2F2NHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ2ODc4CWZpbGU6TGVvRmxvd18wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKWVduZW91SmdrWDBmcGNZaGVzYzR6OTAvOW9IZXkwVWJXUEc4ZnowcmpaaU94V2k5cDlkT2hMWVZ6UmJmTHF6UnhKdGZKMk4xQmwyQlczQ2hsOXVUQmc9PQo=",
-                                             "url":  "https://github.com/Vasylmykhayliv848/LeoFlow-Updates/releases/download/v0.1.5/LeoFlow_0.1.5_x64-setup.exe"
+                                             "signature":  "untrusted comment: signature from tauri secret key\nRUS5VOV4az4KNnvUkBAYWTPPDhfsIEdEvQ9m1dy2NhqvmITKsOlJGqQfrkBv87L/sHoXUKYN4T+F6e8dWDSKe2dhNf19nIQWNQo=\ntrusted comment: timestamp:1798562716\tfile:LeoFlow_0.1.7_x64-setup.exe\tversion:0.1.7\n/d1l0cLIAD1gjy0Qmz8qGpMD0ZipZApbcyWnzxE1/QlYqDa5YywiE0nh/5qESeDGrkrmFdXWTTfDT0Cm8fEpCw==\n",
+                                             "url":  "https://github.com/Vasylmykhayliv848/LeoFlow-Updates/releases/download/v0.1.7/LeoFlow_0.1.7_x64-setup.exe"
                                          }
                   }
 }
